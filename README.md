@@ -19,3 +19,8 @@ Files of equal size can contain different bytes. Use the full toolkit's SHA-256 
 - [First-Line IT Troubleshooting](https://payhip.com/b/4xcp6) includes fictional help-desk cases and worked answers.
 
 You may run and modify this free sample for your own work.
+
+## Kindle editions
+
+- [IPv4 Subnetting Practice Workbook](https://www.amazon.com/dp/B0HTKBRWDS)
+- [First-Line IT Troubleshooting](https://www.amazon.com/dp/B0HTKBK2FZ)
