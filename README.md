@@ -1,2 +1,21 @@
-# folder-diff-sample
-Free Python utility to compare folder paths and file sizes after a copy.
+# Folder Diff Sample
+
+A free Python utility for a quick check after copying a folder. It reports missing paths, extra paths, and files whose byte counts differ. It only reads the folders. Requires Python 3.10 or later and uses the standard library.
+
+To run the bundled example, download and extract [folder-diff-sample.zip](folder-diff-sample.zip), then open a terminal in the extracted `folder-diff-sample` directory.
+
+```sh
+python folder_diff.py example/source example/copy
+```
+
+The example reports `missing.txt` in the source only, `extra.txt` in the copy only, and different sizes for `report.txt`. Exit status 0 means the paths and sizes match, 1 means differences were found, and 2 means the scan failed. Symbolic links are skipped.
+
+Files of equal size can contain different bytes. Use the full toolkit's SHA-256 Folder Compare utility when you need to verify file contents.
+
+## From Alder Signal Books
+
+- [IT Operations Toolkit](https://alder-signal-books.itch.io/it-operations-toolkit) includes SHA-256 folder comparison, checksum verification, log filtering, and a scheduled-job heartbeat checker.
+- [IPv4 Subnetting Practice Workbook](https://payhip.com/b/wqm93) covers practice with IPv4 network addressing.
+- [First-Line IT Troubleshooting](https://payhip.com/b/4xcp6) includes fictional help-desk cases and worked answers.
+
+You may run and modify this free sample for your own work.
