@@ -24,3 +24,5 @@ You may run and modify this free sample for your own work.
 
 - [IPv4 Subnetting Practice Workbook](https://www.amazon.com/dp/B0HTKBRWDS)
 - [First-Line IT Troubleshooting](https://www.amazon.com/dp/B0HTKBK2FZ)
+
+Browse both workbooks on the [Kevin Mefford Books page](https://payhip.com/AlderSignalBooks/blog/news/kevin-mefford-books-alder-signal-books).
