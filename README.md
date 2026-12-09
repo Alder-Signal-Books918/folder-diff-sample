@@ -26,3 +26,5 @@ You may run and modify this free sample for your own work.
 - [First-Line IT Troubleshooting](https://www.amazon.com/dp/B0HTKBK2FZ)
 
 Browse both workbooks on the [Kevin Mefford Books page](https://payhip.com/AlderSignalBooks/blog/news/kevin-mefford-books-alder-signal-books).
+
+[Kevin Mefford Books catalog on GitHub Pages](https://alder-signal-books918.github.io/folder-diff-sample/)
