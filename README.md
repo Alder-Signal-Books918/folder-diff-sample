@@ -28,3 +28,11 @@ You may run and modify this free sample for your own work.
 Browse both workbooks on the [Kevin Mefford Books page](https://payhip.com/AlderSignalBooks/blog/news/kevin-mefford-books-alder-signal-books).
 
 [Kevin Mefford Books catalog on GitHub Pages](https://alder-signal-books918.github.io/folder-diff-sample/)
+
+## Choose a paid tool
+
+- [Folder Compare ($9)](https://payhip.com/b/xKzCi) compares file contents by SHA-256.
+- [Log Window ($9)](https://payhip.com/b/RbN0u) extracts timestamped log lines.
+- [Checksum Audit ($9)](https://payhip.com/b/BQV4p) verifies file transfers with a saved manifest.
+- [Local IT Utilities Bundle ($19)](https://payhip.com/b/opfXL) includes those three tools.
+- [IT Operations Toolkit ($39)](https://payhip.com/b/dkg2B) adds scheduled-job heartbeat monitoring and an incident runbook.
